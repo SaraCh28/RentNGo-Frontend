@@ -51,11 +51,11 @@ const Checkbox = () => {
 ><Link href="/contact"
 
   >Contact Us</Link></li>
-  <li 
+  {/* <li 
             className='hover:bg-[#6438c252] hover:border-gray-400 w-full hover:border-1'
 ><Link href="/dashboard"
 
-  >Admin Dashboard</Link></li>
+  >Admin Dashboard</Link></li> */}
 
   
           </ul>  
